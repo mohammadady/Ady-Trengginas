@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+psikotes.db
+uploads/*
+!uploads/.gitkeep
+.env
+.env.*
+!.env.example
